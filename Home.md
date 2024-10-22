@@ -1,14 +1,14 @@
 # Programsko inženjerstvo ak.god 2024./2025
 ## EduHub
-Grupa: <TG09.3> 
+#### Grupa: <TG09.3> 
 
-Tim: \
+#### Tim: 
 Batinić Lana \
 Bilješko Marija \
 Ivančić Ante \
 Odobašić Borna\
 Rožić Donatela\
 Stolar Maja\
-Vrdoljak Katarina\
+Vrdoljak Katarina
 
-Nastavnik: Vlado Sruk
+#### Nastavnik: Vlado Sruk
