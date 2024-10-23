@@ -1,0 +1,9 @@
+
+| Rev.  | Opis promjene/dodatka | Autori | Datum |
+| ------------- | ------------- | ------------- | ------------- |
+| 0.1  | Napravljen wiki predložak | L.Batinić  | 22.10.2024.  |
+|0.2| Nabrojani funkcionalni zahtjevi | L.Batinić |22.10.2024. |
+|0.3|Definirani obrasci uporabe|L.Batinić|22.10.2024.|
+|0.3.1|Opisani obrasci uporabe|L.Batinić|22.10.2024.|
+|0.4|Dodani aktori|L.Batinić|22.10.2024.|
+|0.5|Dodane stranice na wiki|L.Batinić|23.10.2024.|
