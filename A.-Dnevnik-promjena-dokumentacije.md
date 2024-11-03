@@ -11,3 +11,4 @@
 |0.7|Naprvljene male promjene u README.md i Home na wiki|L.Batinić|29.10.2024.|
 |0.8|Dodana stranica 2., dionici i ostali zahtjevi|L.Batinić|31.10.2024.|
 |0.9|Uređena stranica 4., obrasci uporabe|L.Batinić|31.10.2024.|
+|0.10|Dodani funkcionalni i nefunkcionalni zahtjevi u tablice|L.Batinić|3.11.2024.|
