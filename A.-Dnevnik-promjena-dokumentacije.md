@@ -12,3 +12,4 @@
 |0.8|Dodana stranica 2., dionici i ostali zahtjevi|L.Batinić|31.10.2024.|
 |0.9|Uređena stranica 4., obrasci uporabe|L.Batinić|31.10.2024.|
 |0.10|Dodani funkcionalni i nefunkcionalni zahtjevi u tablice|L.Batinić|3.11.2024.|
+|0.11|Dodana 2 sekvencijska dijagrama|L.Batinić|6.11.2024.|
