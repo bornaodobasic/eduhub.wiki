@@ -13,4 +13,5 @@
 |0.9|Uređena stranica 4., obrasci uporabe|L.Batinić|31.10.2024.|
 |0.10|Dodani funkcionalni i nefunkcionalni zahtjevi u tablice|L.Batinić|3.11.2024.|
 |0.11|Dodana 2 sekvencijska dijagrama|L.Batinić|6.11.2024.|
-|0.12|Dodan kratki opis arhitekture|L.Batinić|6.11.2024|
+|0.12|Dodan kratki opis arhitekture|L.Batinić|6.11.2024.|
+|0.13|Dodan opis tablica|L.Batinić|7.11.2024.|
