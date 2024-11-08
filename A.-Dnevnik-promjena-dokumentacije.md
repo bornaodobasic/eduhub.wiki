@@ -15,3 +15,6 @@
 |0.11|Dodana 2 sekvencijska dijagrama|L.Batinić|6.11.2024.|
 |0.12|Dodan kratki opis arhitekture|L.Batinić|6.11.2024.|
 |0.13|Dodan opis tablica|L.Batinić|7.11.2024.|
+|0.14|Manje jezične promjene na 2. stranici|L.Batinić|8.11.2024.|
+|0.15|Izmjena rasporeda 4. stranice|L.Batinić|8.11.2024.|
+|0.16|Dodan dijagram baze podataka|L.Batinić|8.11.2024.|
