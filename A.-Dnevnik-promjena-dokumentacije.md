@@ -18,3 +18,4 @@
 |0.14|Manje jezične promjene na 2. stranici|L.Batinić|8.11.2024.|
 |0.15|Izmjena rasporeda 4. stranice|L.Batinić|8.11.2024.|
 |0.16|Dodan dijagram baze podataka|L.Batinić|8.11.2024.|
+|0.17|Dodan opis projektnog zadatka|L.Batinić|11.11.2024.|
