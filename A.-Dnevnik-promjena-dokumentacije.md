@@ -22,3 +22,4 @@
 |0.18|Manje promjene u tekstu na 5.stranici|L.Batinić|12.11.2024.|
 |0.19|Dodan učenik kao aktor  i dionik|L.Batinić|12.11.2024.|
 |0.20|Promjenjen dijagram glavnih funkcionalnosti|L.Batinić|12.11.2024.|
+|0.21|Dodan dijagram razreda|L.Batinić|12.11.2024.|
