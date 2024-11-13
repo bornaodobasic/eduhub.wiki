@@ -7,7 +7,6 @@
 #### Tim: 
 Batinić Lana \
 Bilješko Marija \
-Ivančić Ante \
 Odobašić Borna\
 Rožić Donatela\
 Stolar Maja\
