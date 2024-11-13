@@ -23,3 +23,4 @@
 |0.19|Dodan učenik kao aktor  i dionik|L.Batinić|12.11.2024.|
 |0.20|Promjenjen dijagram glavnih funkcionalnosti|L.Batinić|12.11.2024.|
 |0.21|Dodan dijagram razreda|L.Batinić|12.11.2024.|
+|0.22|Maknut s popisa član koji je odustao, dodan 4. sastanak|L.Batinić|13.11.2024.|
