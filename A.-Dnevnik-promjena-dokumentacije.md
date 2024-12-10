@@ -26,3 +26,4 @@
 |0.22|Maknut s popisa član koji je odustao, dodan 4. sastanak|L.Batinić|13.11.2024.|
 |0.23|Manje jezične promjene, uređene stranice prema predlošku|L.Batinić|15.11.2024.|
 |0.24|Dodani promijenjeni dijagrami|L.Batinić|15.11.2024.|
+|1.1|Promijenjen dijagram razreda|L.Batinić|10.12.2024.|
