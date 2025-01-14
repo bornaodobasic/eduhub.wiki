@@ -27,3 +27,6 @@
 |0.23|Manje jezične promjene, uređene stranice prema predlošku|L.Batinić|15.11.2024.|
 |0.24|Dodani promijenjeni dijagrami|L.Batinić|15.11.2024.|
 |1.1|Promijenjen dijagram razreda|L.Batinić|10.12.2024.|
+|1.2|Uređen wiki po novom predlošku|L.Batinić|28.12.2024.|
+|1.3|Prilagođeni funkcijski zahtjevi radu aplikacije|L.Batinić|12.1.2025.|
+|1.4|Prilagođeni obrasci uporabe radu aplikacije|L.Batinić|14.1.2025.|
