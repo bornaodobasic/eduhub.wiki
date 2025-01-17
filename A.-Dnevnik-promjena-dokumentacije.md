@@ -30,3 +30,4 @@
 |1.2|Uređen wiki po novom predlošku|L.Batinić|28.12.2024.|
 |1.3|Prilagođeni funkcijski zahtjevi radu aplikacije|L.Batinić|12.1.2025.|
 |1.4|Prilagođeni obrasci uporabe radu aplikacije|L.Batinić|14.1.2025.|
+|1.5|Dodani promijenjeni dijagrami|L.Batinić|17.1.2045.|
