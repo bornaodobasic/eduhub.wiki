@@ -36,8 +36,8 @@
 |Opis projektnog zadatka|4||||||
 |Funkcionalni zahtjevi|2||1||||
 |Opis pojedinih obrazaca|5||||||
-|Dijagram obrazaca|5||||||
-|Sekvencijski dijagrami|4||||||
+|Dijagram obrazaca|6||||||
+|Sekvencijski dijagrami|5||||||
 |Opis ostalih zahtjeva|0.5||||||
 |Arhitektura i dizajn sustava|2.5||3||||
 |Baza podataka|||11|2|2||
