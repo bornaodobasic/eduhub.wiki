@@ -31,3 +31,5 @@
 |1.3|Prilagođeni funkcijski zahtjevi radu aplikacije|L.Batinić|12.1.2025.|
 |1.4|Prilagođeni obrasci uporabe radu aplikacije|L.Batinić|14.1.2025.|
 |1.5|Dodani promijenjeni dijagrami|L.Batinić|17.1.2045.|
+|1.6|Promjenjen dijagram baze i izgled 4. stranice|L.Batinić|19.1.2025.|
+|1.7|Dodan zaključak|L.Batinić|19.1.2025.|
