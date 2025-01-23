@@ -1,4 +1,4 @@
-#Dnevnik sastajanja **Kontinuirano osvježavanje**
+# Dnevnik sastajanja 
 
 1. sastanak
 * Datum: 17. listopada 2024.
@@ -27,7 +27,45 @@
 * Prisustvovali: L.Batinić, M.Bilješko, B.Odobašić, D.Rožić, M.Stolar, K.Vrdoljak
 * Teme sastanka: 
   - završni dogovori oko 1.predaje projekta, spajanju front-enda i back-enda
- 
+
+# Plan rada
+
+**Prvi dio**   
+
+Dogovor oko funkcijskih zahtjeva i učenje novih tehnologija uzelo je veći dio ciklusa. 
+Zadnja dva tjedna dogovor je bio da se radi baza i početne funkcionalnosti.
+
+**Drugi dio**  
+
+Vođa tima napravio je raspored rada po tjednima:
+1. tjedan 16.12.-22.12.
+ * logout handler
+ * gore desno - ime i prezime osobe izvučeno iz baze
+ * podaci o vremenu na /home, /ucenik...
+ * definiranje točne lokacije škole
+ * admin može dodavati učenike viših razreda
+ * admin može brisati bilo što iz baze (ako su podaci neupotrebljivi)
+ * admin nastavniku dodaje predmete (ili uklanja)
+ * učenik može dodavati aktivnosti (prije početka 2025/26 godine)
+ * omogućiti učeniku ispis potvrde na mail (ravnatelj i djelatnik mogu vidjeti izvještaj)
+2. tjedan 23.12.-29.12.
+ * pregled upisanih predmeta i aktivnosti učenika
+ * pregled zauzeća učionica
+ * dodavanje materijala - nastavnik
+ * praćenje pristupa materijalima
+ * slanje mailova
+ * posebna obavijest u vezi terenske nastave koja ima ugrađenu rutu od škole do tog mjesta
+3. tjedan 30.12.-5.1.
+ * dovršetak generiranja rasporeda sati
+ * omogućavanje komunikacije (privatni razgovori, grupe)
+ * nastavnik bira sate kad ne može predavati
+ * pregled kalendara rasporeda
+ * bug fixes
+ * novi zahtjevi
+
+
+Nakon toga rad na zaostatcima i greškama.
+
 # Tablica aktivnosti
 
 ||Batinić Lana|Bilješko Marija|Odobašić Borna|Rožić Donatela|Stolar Maja|Vrdoljak Katarina|
