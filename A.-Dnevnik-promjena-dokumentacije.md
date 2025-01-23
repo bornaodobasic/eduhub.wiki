@@ -33,3 +33,5 @@
 |1.5|Dodani promijenjeni dijagrami|L.Batinić|17.1.2045.|
 |1.6|Promjenjen dijagram baze i izgled 4. stranice|L.Batinić|19.1.2025.|
 |1.7|Dodan zaključak|L.Batinić|19.1.2025.|
+|1.8|Promjenjen dijagram baze i tablice baze|L.Batinić|22.1.2025.|
+|1.9|Dodani dijagrami stanja i aktivnosti|L.Batinić|23.1.2025.|
