@@ -42,15 +42,15 @@
 |Arhitektura i dizajn sustava|2.5||3||||
 |Baza podataka|||11|2|2||
 |Dijagram razreda|1||||||
-|Dijagram stanja|||||||
-|Dijagram aktivnosti|||||||
+|Dijagram stanja|1.5||||||
+|Dijagram aktivnosti|2||||||
 |Dijagram komponenti|||||||
 |Korištene tehnologije i alati|||||||
 |Ispitivanje programskog rješenja||3|8|1|2|2|
 |Dijagram razmještaja|||||||
 |Upute za puštanje u pogon|||||||
 |Dnevnik sastajanja|0.5||||||
-|Zaključak i budući rad|||||||
+|Zaključak i budući rad|1||||||
 |Popis literature|||||||
 |Učenje novih tehnologija||4|15|5|5|4|
 |izrada korisničkog sučelja||11|1|||6|
@@ -65,6 +65,4 @@ _dio 2. revizije_
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors
 
 # Ključni izazovi i rješenja
-Zaključno
-Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Izazova je bilo tijekom cijele izrade projekta. Prvi izazov bilo je neznanje. Učenje novih tehnologija bio je prvi zadatak koji su svi članovi tima trebali riješiti. Jedan od izazova je i manjak direktne komunikacije i usklađivanje svačijih obaveza sa zajedničkim radom na projektu. Radilo se na puno grana, pa je proces spajanja svega trajao nepotrebno dugo. 
