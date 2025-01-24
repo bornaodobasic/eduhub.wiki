@@ -90,7 +90,7 @@ Nakon toga rad na zaostatcima i greškama.
 |Dnevnik sastajanja|0.5||||||
 |Zaključak i budući rad|1.5||||||
 |Popis literature|||||||
-|Učenje novih tehnologija|1|4|20|5|5|4|
+|Učenje novih tehnologija|1|4|20|11|5|4|
 |izrada korisničkog sučelja||11|1|||6|
 |spajanje s bazom podataka||9|5|3|2|4|
 |Izrada backenda|||70|52|13||
