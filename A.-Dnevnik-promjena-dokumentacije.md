@@ -40,3 +40,4 @@
 |1.12|Dodani dijagrami komponenata i razmještaja|L.Batinić|24.1.2025.|
 |1.13|Manje jezične promjene|L.Batinić|24.1.2025.|
 |1.14|Opisani dijagrami, dodane tehnologije i uređen plan rada|L.Batinić|24.1.2025.|
+|1.15|Dodan dijagram pregleda promjena|L.Batinic|24.1.2025.|
