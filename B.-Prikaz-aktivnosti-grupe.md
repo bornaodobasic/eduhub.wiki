@@ -90,11 +90,11 @@ Nakon toga rad na zaostatcima i greškama.
 |Dnevnik sastajanja|0.5||||||
 |Zaključak i budući rad|1.5||||||
 |Popis literature|||||||
-|Učenje novih tehnologija|1|10|20|11|5|4|
-|izrada korisničkog sučelja||20|1|||6|
+|Učenje novih tehnologija|1|10|20|11|5|10|
+|izrada korisničkog sučelja||20|1|||15|
 |spajanje s bazom podataka||3|5|3|2|4|
 |Izrada backenda|||70|52|13||
-|Izrada frontenda||45|4|||10|
+|Izrada frontenda||45|4|||40|
 |Postavljanje na server|||6||||
 
 # Dijagram pregleda promjena
