@@ -35,3 +35,5 @@
 |1.7|Dodan zaključak|L.Batinić|19.1.2025.|
 |1.8|Promjenjen dijagram baze i tablice baze|L.Batinić|22.1.2025.|
 |1.9|Dodani dijagrami stanja i aktivnosti|L.Batinić|23.1.2025.|
+|1.10|Napisane upute za puštanje u pogon|B.Odobašić|24.1.2025.|
+|1.11|Opisana ispitivanja programskog rješenja|B.Odobašić|24.1.2025.|
