@@ -92,7 +92,7 @@ Nakon toga rad na zaostatcima i greškama.
 |Popis literature|||||||
 |Učenje novih tehnologija|1|10|20|11|5|4|
 |izrada korisničkog sučelja||20|1|||6|
-|spajanje s bazom podataka||9|5|3|2|4|
+|spajanje s bazom podataka||3|5|3|2|4|
 |Izrada backenda|||70|52|13||
 |Izrada frontenda||45|4|||10|
 |Postavljanje na server|||6||||
