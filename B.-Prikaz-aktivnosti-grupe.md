@@ -82,13 +82,13 @@ Nakon toga rad na zaostatcima i greškama.
 |Dijagram razreda|1||||||
 |Dijagram stanja|1.5||||||
 |Dijagram aktivnosti|2||||||
-|Dijagram komponenti|||||||
+|Dijagram komponenti|1||||||
 |Korištene tehnologije i alati|||2||||
 |Ispitivanje programskog rješenja||3|15|1|2|2|
-|Dijagram razmještaja|||||||
+|Dijagram razmještaja|1||||||
 |Upute za puštanje u pogon|||3||||
 |Dnevnik sastajanja|0.5||||||
-|Zaključak i budući rad|1||||||
+|Zaključak i budući rad|1.5||||||
 |Popis literature|||||||
 |Učenje novih tehnologija||4|20|5|5|4|
 |izrada korisničkog sučelja||11|1|||6|
