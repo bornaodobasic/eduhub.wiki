@@ -98,9 +98,10 @@ Nakon toga rad na zaostatcima i greškama.
 |Postavljanje na server|||6||||
 
 # Dijagram pregleda promjena
-_dio 2. revizije_
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors
+<img src="https://github.com/bornaodobasic/eduhub/blob/master/photo/drugaPredaja/Dijagram%20pregleda%20promjena.png" alt="Slika B.1: Dijagram pregleda promjena" width="1000"/>
+
+Slika B.1: Dijagram pregleda promjena
 
 # Ključni izazovi i rješenja
 Izazova je bilo tijekom cijele izrade projekta. Prvi izazov bilo je neznanje. Učenje novih tehnologija bio je prvi zadatak koji su svi članovi tima trebali riješiti. Jedan od izazova je i manjak direktne komunikacije i usklađivanje svačijih obaveza sa zajedničkim radom na projektu. Radilo se na puno grana, pa je proces spajanja svega trajao nepotrebno dugo. 
