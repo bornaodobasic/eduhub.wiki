@@ -82,19 +82,19 @@ Nakon toga rad na zaostatcima i greškama.
 |Dijagram razreda|1||||||
 |Dijagram stanja|1.5||||||
 |Dijagram aktivnosti|2||||||
-|Dijagram komponenti|1||||||
+|Dijagram komponenti|1||||0.5||
 |Korištene tehnologije i alati|0.5||2||||
-|Ispitivanje programskog rješenja||3|15|5|2|2|
+|Ispitivanje programskog rješenja||3|15|5|5|2|
 |Dijagram razmještaja|1||||||
 |Upute za puštanje u pogon|||3||||
 |Dnevnik sastajanja|0.5||||||
 |Zaključak i budući rad|1.5||||||
 |Popis literature|||||||
-|Učenje novih tehnologija|1|10|20|11|5|10|
-|izrada korisničkog sučelja||20|1|||15|
-|spajanje s bazom podataka||3|5|3|2|4|
-|Izrada backenda|||70|52|13||
-|Izrada frontenda||45|4|||40|
+|Učenje novih tehnologija|1|10|20|11|11|10|
+|izrada korisničkog sučelja||20|1||1|15|
+|spajanje s bazom podataka||3|5|3|4|4|
+|Izrada backenda|||70|52|50||
+|Izrada frontenda||45|4||5|40|
 |Postavljanje na server|||6||||
 
 # Dijagram pregleda promjena
